@@ -3,8 +3,6 @@
 HTML ve CSS ile hazırladığım, herkesin kendi bilgileriyle doldurup kullanabileceği tek sayfalık kişisel tanıtım sayfası şablonu.
 Web Tasarımı dersi kapsamında geliştirdim.
 
-🔗 **Canlı önizleme:** https://ahmet-kocaturk.github.io/kisisel-web-sayfasi/
-
 ## Ekran Görüntüsü
 
 ![Sayfanın ekran görüntüsü](ekran-goruntusu.png)
